@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Retail Companion",
+  "version": "1.0",
+  "description": "Offline-capable POS and CRM for retailers. Manage inventory, sales, and customers locally.",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "permissions": [
+    "sidePanel",
+    "storage", 
+    "unlimitedStorage"
+  ],
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "action": {
+    "default_title": "Open Retail Companion"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}

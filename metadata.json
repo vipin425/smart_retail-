@@ -1,0 +1,7 @@
+{
+  "name": "Smart Retail Companion",
+  "description": "A CRM and Offer generation tool for retailers. Manage customers, analyze bills via AI, and send personalized WhatsApp offers based on purchase history and special dates.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
